@@ -1,0 +1,5 @@
+.env
+token.txt
+__pycache__/
+.venv/
+discord.log*

@@ -1,3 +1,4 @@
-discord.py
-yt-dlp
-python-dotenv
+discord.py[voice]>=2.7.1
+yt-dlp>=2026.12.12
+requests>=2.32
+python-dotenv>=1.0

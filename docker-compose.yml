@@ -1,0 +1,17 @@
+services:
+  anghami-bot:
+    build:
+      context: .
+      dockerfile: Dockerfile
+    container_name: anghami-bot
+    restart: unless-stopped
+    environment:
+      DISCORD_TOKEN: ${DISCORD_TOKEN}
+      DISCORD_PREFIX: ${DISCORD_PREFIX:-$}
+      DISCORD_OWNER_ID: ${DISCORD_OWNER_ID:-}
+      ONLY_ADMINS: ${ONLY_ADMINS:-False}
+    logging:
+      driver: json-file
+      options:
+        max-size: "10m"
+        max-file: "3"
